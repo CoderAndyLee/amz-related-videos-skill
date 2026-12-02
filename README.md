@@ -14,28 +14,20 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="assets/qr-ai-group.png" alt="跨境 AI 交流群二维码" width="160" /></td>
-    <td align="center" width="33%"><img src="assets/qr-wecom.png" alt="企业微信二维码 andylee610" width="160" /></td>
-    <td align="center" width="33%"><img src="assets/qr-gzh.png" alt="公众号 Andy聊跨境 二维码" width="160" /></td>
+    <td align="center" width="25%"><img src="assets/qr-wecom.png" alt="企业微信二维码 andylee610" width="160" /></td>
+    <td align="center" width="25%"><img src="assets/qr-gzh.png" alt="公众号 Andy聊跨境 二维码" width="160" /></td>
+    <td align="center" width="25%"><img src="assets/qr-blog.png" alt="Andy聊跨境个人博客二维码" width="160" /></td>
+    <td align="center" width="25%"><img src="assets/qr-github.png" alt="GitHub 主页二维码 CoderAndyLee" width="160" /></td>
   </tr>
   <tr>
-    <td align="center"><strong>跨境 AI 交流群</strong><br />扫码加入交流群</td>
     <td align="center"><strong>企业微信</strong><br /><code>andylee610</code></td>
     <td align="center"><strong>公众号</strong><br />Andy聊跨境</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/qr-blog.png" alt="Andy聊跨境个人博客二维码" width="160" /></td>
-    <td align="center"><img src="assets/qr-github.png" alt="GitHub 主页二维码 CoderAndyLee" width="160" /></td>
-    <td></td>
-  </tr>
-  <tr>
     <td align="center"><strong>个人博客</strong><br /><a href="https://www.amzandy.cn">amzandy.cn</a></td>
     <td align="center"><strong>GitHub 主页</strong><br /><a href="https://github.com/CoderAndyLee">CoderAndyLee</a></td>
-    <td></td>
   </tr>
 </table>
 
-> 群二维码有效期较短。如已过期，请添加企业微信并备注「进群」。
+> 想进交流群，请先添加企业微信并备注「进群」，通过后再拉你进群。
 
 其他入口：[博客 www.amzandy.cn](https://www.amzandy.cn) · [关于 Andy](https://www.amzandy.cn/about) · [知无不言 @Andy聊跨境](https://www.wearesellers.com/people/Andy%E8%81%8A%E8%B7%A8%E5%A2%83) · [GitHub @CoderAndyLee](https://github.com/CoderAndyLee) · [B站](https://space.bilibili.com/123825708) · [小红书](https://www.xiaohongshu.com/user/profile/5bf3f472072c310001566289) · [抖音](https://www.douyin.com/user/MS4wLjABAAAAh5LCdk8fqTBmwlSVjhkhdz4LG4qweglXbn2-e_RhVGh5Id3ZEEQDDDycCDGKwmRr) · 邮箱 `andyylee1997@163.com`
 
